@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 定义一个ehcache缓存配置文件 -->
+<ehcache>
+    <!-- 定义一个名为resumeCache的缓存块 -->
+    <cache name="resumeCache"
+           maxBytesLocalHeap="50m"
+           timeToLiveSecond="300">
+    </cache>
+
+    <!-- 设置本地堆的最大缓存大小为50MB -->
+    <!-- 设置缓存元素的最大生存时间为300秒 -->
+</ehcache>

@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		 xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+
+	<!-- 项目的基本信息 -->
+	<groupId>cn.jia</groupId>
+	<artifactId>boot_zhaopin</artifactId>
+	<version>0.0.1-SNAPSHOT</version>
+	<packaging>war</packaging>
+
+	<name>part-time-job</name>
+	<description>part-time-job project for Spring Boot</description>
+
+	<!-- 指定父项目的坐标，以继承一些基本配置 -->
+	<parent>
+		<groupId>org.springframework.boot</groupId>
+		<artifactId>spring-boot-starter-parent</artifactId>
+		<version>1.5.6.RELEASE</version>
+		<relativePath/>
+	</parent>
+
+	<!-- 项目属性，如编码格式和Java版本 -->
+	<properties>
+		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+		<java.version>1.8</java.version>
+	</properties>
+
+	<!-- 项目依赖 -->
+	<dependencies>
+		<!-- Spring Boot Web依赖，提供Web应用的基本功能 -->
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-web</artifactId>
+		</dependency>
+
+		<!-- Spring Boot Tomcat依赖，内嵌Tomcat服务器 -->
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-tomcat</artifactId>
+		</dependency>
+
+		<!-- MyBatis和Spring Boot集成依赖 -->
+		<dependency>
+			<groupId>tk.mybatis</groupId>
+			<artifactId>mapper-spring-boot-starter</artifactId>
+			<version>2.1.5</version>
+		</dependency>
+		<dependency>
+			<groupId>org.mybatis.spring.boot</groupId>
+			<artifactId>mybatis-spring-boot-starter</artifactId>
+			<version>1.3.1</version>
+		</dependency>
+
+		<!-- MySQL连接器 -->
+		<dependency>
+			<groupId>mysql</groupId>
+			<artifactId>mysql-connector-java</artifactId>
+			<version>8.0.13</version>
+		</dependency>
+
+		<!-- 其他常用依赖 -->
+		<dependency>
+			<groupId>org.apache.commons</groupId>
+			<artifactId>commons-lang3</artifactId>
+			<version>3.4</version>
+		</dependency>
+
+		<!-- MyBatis分页插件 -->
+		<dependency>
+			<groupId>com.github.pagehelper</groupId>
+			<artifactId>pagehelper</artifactId>
+			<version>4.1.0</version>
+		</dependency>
+		<!-- MyBatis 分页插件依赖 -->
+		<!-- 此依赖用于MyBatis项目中的分页功能，提供对查询结果进行分页的能力 -->
+		<dependency>
+			<groupId>com.github.miemiedev</groupId>
+			<artifactId>mybatis-paginator</artifactId>
+			<version>1.2.17</version>
+		</dependency>
+
+		<!-- JSQLParser 依赖 -->
+		<!-- 此依赖用于解析Java项目中的SQL语句，支持复杂的SQL操作和分析 -->
+		<dependency>
+			<groupId>com.github.jsqlparser</groupId>
+			<artifactId>jsqlparser</artifactId>
+			<version>0.9.4</version>
+		</dependency>
+
+
+		<!-- email-->
+		<!--<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-mail</artifactId>
+		</dependency>-->
+
+		<!-- https://mvnrepository.com/artifact/net.sf.json-lib/json-lib -->
+		<!-- json-lib 依赖，用于处理JSON，兼容JDK 1.5 -->
+		<dependency>
+			<groupId>net.sf.json-lib</groupId>
+			<artifactId>json-lib</artifactId>
+			<version>2.4</version>
+			<classifier>jdk15</classifier>
+		</dependency>
+
+		<!-- Apache Shiro相关依赖，用于权限控制和安全管理 -->
+		<!-- shiro-core: Shiro的核心模块 -->
+		<dependency>
+			<groupId>org.apache.shiro</groupId>
+			<artifactId>shiro-core</artifactId>
+			<version>1.2.3</version>
+		</dependency>
+
+		<!-- shiro-spring: Shiro与Spring的集成模块 -->
+		<dependency>
+			<groupId>org.apache.shiro</groupId>
+			<artifactId>shiro-spring</artifactId>
+			<version>1.2.3</version>
+		</dependency>
+
+		<!-- 文件上传相关依赖 -->
+		<!-- commons-fileupload: 提供文件上传功能 -->
+		<dependency>
+			<groupId>commons-fileupload</groupId>
+			<artifactId>commons-fileupload</artifactId>
+			<version>1.2.2</version>
+		</dependency>
+
+		<!-- commons-io: 提供I/O操作支持，用于文件上传配合使用 -->
+		<dependency>
+			<groupId>commons-io</groupId>
+			<artifactId>commons-io</artifactId>
+			<version>2.0.1</version>
+		</dependency>
+
+		<!-- Groovy是JVM的一个替代语言（替代是指可以用 Groovy 在Java平台上进行 Java 编程），使用方式基本与使用 Java代码的方式相同-->
+		<dependency>
+			<groupId>org.codehaus.groovy</groupId>
+			<artifactId>groovy-all</artifactId>
+			<version>2.4.3</version>
+		</dependency>
+
+		<!-- 常用工具库依赖 -->
+		<dependency>
+			<groupId>org.apache.commons</groupId>
+			<artifactId>commons-lang3</artifactId>
+			<version>3.4</version>
+		</dependency>
+		<!-- Java Servlet API 依赖 -->
+		<dependency>
+			<groupId>javax.servlet</groupId>
+			<artifactId>javax.servlet-api</artifactId>
+		</dependency>
+		<!-- JSTL 标准标签库依赖 -->
+		<dependency>
+			<groupId>javax.servlet</groupId>
+			<artifactId>jstl</artifactId>
+		</dependency>
+		<!-- Tomcat 的 JSP 解析器依赖 -->
+		<dependency>
+			<groupId>org.apache.tomcat.embed</groupId>
+			<artifactId>tomcat-embed-jasper</artifactId>
+		</dependency>
+
+		<!-- Google Guava 库依赖 包含了诸多实用的工具类,如集合类、缓存类、并发工具类、字符串处理类等-->
+		<dependency>
+			<groupId>com.google.guava</groupId>
+			<artifactId>guava</artifactId>
+			<version>23.0</version>
+		</dependency>
+
+		<!-- Ehcache 缓存框架依赖 -->
+		<dependency>
+			<groupId>net.sf.ehcache</groupId>
+			<artifactId>ehcache</artifactId>
+		</dependency>
+
+		<!-- Spring Boot 测试依赖 -->
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-test</artifactId>
+			<scope>test</scope>
+		</dependency>
+		<!-- JSON 处理库依赖 -->
+		<dependency>
+			<groupId>net.minidev</groupId>
+			<artifactId>json-smart</artifactId>
+			<version>RELEASE</version>
+		</dependency>
+		<!-- Lombok 工具依赖，用于简化 Java Bean 的开发 -->
+		<dependency>
+			<groupId>org.projectlombok</groupId>
+			<artifactId>lombok</artifactId>
+			<version>1.16.16</version>
+		</dependency>
+
+	</dependencies>
+
+	<!-- 定义构建插件 -->
+	<build>
+	    <plugins>
+	        <!-- Spring Boot Maven插件，用于构建和打包Spring Boot应用 -->
+	        <plugin>
+	            <groupId>org.springframework.boot</groupId>
+	            <artifactId>spring-boot-maven-plugin</artifactId>
+	        </plugin>
+	        <!-- MyBatis Generator插件，用于自动生成MyBatis相关代码 -->
+	        <plugin>
+	            <groupId>org.mybatis.generator</groupId>
+	            <artifactId>mybatis-generator-maven-plugin</artifactId>
+	            <version>1.3.2</version>
+	            <configuration>
+	                <!-- 设置生成过程中输出详细信息 -->
+	                <verbose>true</verbose>
+	                <!-- 设置覆盖已存在的文件 -->
+	                <overwrite>true</overwrite>
+	            </configuration>
+	        </plugin>
+	        <!-- Maven编译插件，设置编译版本和编码 -->
+	        <plugin>
+	            <groupId>org.apache.maven.plugins</groupId>
+	            <artifactId>maven-compiler-plugin</artifactId>
+	            <configuration>
+	                <!-- 设置Java源代码版本 -->
+	                <source>1.8</source>
+	                <!-- 设置目标Java版本 -->
+	                <target>1.8</target>
+	                <!-- 设置编码格式 -->
+	                <encoding>UTF-8</encoding>
+	                <!-- 设置外部库目录 -->
+	                <compilerArguments>
+	                    <extdirs>${project.basedir}/src/main/webapp/WEB-INF/lib</extdirs>
+	                </compilerArguments>
+	            </configuration>
+	        </plugin>
+	        <!-- Jetty Maven插件，用于在开发过程中启动Jetty服务器 -->
+	        <plugin>
+	            <groupId>org.eclipse.jetty</groupId>
+	            <artifactId>jetty-maven-plugin</artifactId>
+	            <version>9.3.8.v20160314</version>
+	        </plugin>
+	    </plugins>
+	</build>
+
+
+</project>

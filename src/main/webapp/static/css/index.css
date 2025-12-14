@@ -1,0 +1,265 @@
+#ad{
+	margin-top: -20px;
+	width:100% ;
+	height:35em;
+	/*background-image: url("../../static/img/banner-1.jpg");*/
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	position: relative;
+}
+#ad div.text{
+	font-family: "Arial", sans-serif;
+	font-style: italic;
+	font-size: 50px;
+	color: white;
+	background:rgb(30,144,255);
+	position: relative;
+	height:170px;
+	display: flex;
+    align-items: center; /* 垂直居中 */
+    text-align: left;
+    padding-left:300px;
+}
+#ad .container {
+    display: flex;
+    align-items: center; /* 垂直居中 */
+    padding-left: 300px; /* 调整图片和文字之间的距离 */
+}
+#ad .search{
+    width: auto;
+	height: auto;
+	position: relative;
+	top: 100px;
+	display: inline-table;
+}
+
+#ad .image-container-2 {
+    position: absolute;
+    left: -250px;
+    top: -70px;
+}
+#ad .choose{
+	width: 300px;
+}
+#ad .choose ul li{
+	list-style: none;
+	font-family: "微软雅黑";
+	font-size: medium;
+	color: white;
+	padding-right:20px ;
+	float: left;
+}
+strong{
+	font-family: "微软雅黑";
+	font-size: 30px;
+}
+
+
+#container{
+    width: 90%;
+    height: 500px;
+	margin-top: -20px;
+	margin-bottom: 100px;
+	position: relative;
+	display:flex;
+}
+#container .imgBox{
+    width: 50%;
+    height: 100%;
+    position: relative;
+    margin-left:400px;
+}
+#container .imgBox img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+}
+#prevBtn, #nextBtn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#prevBtn {
+    left: 0;
+}
+
+#nextBtn {
+    right: 0;
+}
+
+#container .login-success{
+    width:20%;
+    height:100%;
+    background:white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+#container .login-success .top-section {
+    display: flex;
+    align-items: flex-start; /* 图片和文本垂直靠上 */
+    width: 100%; /* 让top-section占据整个宽度 */
+    margin-bottom: 20px; /* 添加底部边距 */
+}
+
+#container .login-success .profile-image {
+    width: 80px; /* 调整图片大小 */
+    height: 80px; /* 调整图片大小 */
+    margin-left: 50px;
+    margin-top:50px;
+}
+
+#container .login-success .greeting {
+    margin-top:75px;
+    font-size:25px;
+    margin-left:20px;
+}
+
+#a1 {
+    display: flex;
+    align-items: center; /* 垂直居中文本 */
+    justify-content: center; /* 水平居中文本 */
+    height: 50px;
+    width: 120px;
+    color: rgb(30,144,255); /* 设置链接文本颜色为蓝色 */
+    text-decoration: none; /* 移除链接的下划线 */
+    border: 1px solid #ccc; /* 添加边框 */
+    margin: 0 20px;
+    border-color: rgb(30,144,255); /* 设置边框颜色为蓝色 */
+    border-radius: 10px;
+}
+
+#a2 {
+    display: flex;
+    align-items: center; /* 垂直居中文本 */
+    justify-content: center; /* 水平居中文本 */
+    height: 50px;
+    width: 120px;
+    color: white; /* 设置链接文本颜色为白色 */
+    text-decoration: none; /* 移除链接的下划线 */
+    border: 1px solid #ccc; /* 添加边框 */
+    margin: 0 20px;
+    background-color: rgb(30,144,255); /* 设置背景颜色为蓝色 */
+    border-radius: 10px;
+}
+
+#container .login-success .bottom-section {
+    display: flex;
+    justify-content: center; /* 按钮水平居中 */
+    margin-top:60px;
+}
+
+#container .login{
+    width:20%;
+    height:100%;
+    background:white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#container .login .login-text{
+    font-size:50px;
+    margin:30px 0 30px 0;
+    position: relative;
+}
+#container .login .login-text::after {
+    content: "";
+    width: 100%;
+    height: 3px;
+    background-color: rgb(30,144,255);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+#container .login-form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    margin-top:10px;
+}
+#container .login-form .form-group {
+    display: flex;
+    align-items: center; /* 将标签和输入框垂直居中 */
+    margin-bottom:20px;
+}
+#container .login-form input{
+    width: 250px;
+    height: 40px;
+    border: 1px solid #ddd; /* 将边框颜色设置为浅灰色 */
+    background-color: white; /* 设置背景颜色为白色 */
+}
+
+#loginBtn{
+    margin-bottom: 30px;
+    width:80px;
+    height:40px;
+    border: 1px solid #ddd;
+}
+
+
+#category{
+	margin-top: 20px;
+	display: inline-table;
+}
+#category .title{
+    font-family: "微软雅黑";
+	font-size: 35px;
+	color: black;
+	position: relative;
+	margin-bottom: 50px;
+}
+#category .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 10px;
+}
+
+#category .grid a {
+    display: block;
+    text-decoration: none;
+    margin:10px 10px 10px 10px;
+    border-radius: 10px; /* 设置圆角 */
+    background-color: white;
+}
+
+#category .grid img {
+    width: 500px;
+    height: auto;
+    border-radius: 10px; /* 设置圆角 */
+}
+#category .grid span {
+    display: block;
+    font-size: 20px;
+    color:black;
+    margin:10px 0 10px 0;
+}
+ #liucheng{
+ 	clear: both;
+	position: relative;
+	top: 40px;
+}
+#liucheng p{
+	font-family: "微软雅黑";
+	font-size: x-large;
+	font-weight: bold;
+	text-align: center;
+	margin: 20px auto;
+	width: 300px;
+}
+

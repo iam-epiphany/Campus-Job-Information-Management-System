@@ -1,0 +1,10 @@
+cn\jia\service\serviceImpl\CollectionServiceImplTest.class
+cn\jia\DemoApplicationTests.class
+cn\jia\service\serviceImpl\EducationServiceImplTest.class
+cn\jia\service\serviceImpl\PositionServiceImplTest.class
+cn\jia\service\serviceImpl\SkillServiceImplTest.class
+cn\jia\service\serviceImpl\WorkServiceImplTest.class
+cn\jia\service\serviceImpl\CampusServiceImplTest.class
+cn\jia\service\serviceImpl\ProjectServiceImplTest.class
+cn\jia\service\serviceImpl\ResumeServiceImplTest.class
+cn\jia\service\serviceImpl\QuestionServiceImplTest.class

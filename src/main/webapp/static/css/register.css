@@ -1,0 +1,48 @@
+/* Global Styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "微软雅黑";
+    display: flex;
+    justify-content: center; /* 水平居中 */
+}
+
+.container {
+    padding: 20px;
+}
+
+/* Registration Section */
+.login-section {
+    background-color: white;
+    margin-top: 100px;
+    border: 1px solid white; /* Blue border */
+    padding: 20px;
+    box-shadow: 0 0 20px 10px #ddd; /* Apply shadow effect, color is blue */
+    margin-left: 270px; /* Adjust to an appropriate right margin */
+}
+
+#title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#login {
+    font-size: 36px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+#right {
+    margin-top: 20px;
+}
+
+/* Background Image Section */
+.bg-section {
+    margin-top: 100px;
+    width: 50%; /* Adjust width as needed */
+    height: 600px; /* Adjust height as needed */
+    background-image: url('../img/register-bg.png'); /* Specify the path to your image */
+    background-size: cover;
+    margin-left: -250px;
+}

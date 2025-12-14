@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="boot_zhaopin" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="boot_zhaopin" options="-extdirs &quot;D:\文档\软件平台技术Java Web\大作业\系统\part-time-job/src/main/webapp/WEB-INF/lib&quot;" />
+      <module name="part-time-job" options="-extdirs &quot;D:\idea_project\Campus Recruitment System4.15\part-time-job/src/main/webapp/WEB-INF/lib&quot;" />
+    </option>
+  </component>
+</project>
